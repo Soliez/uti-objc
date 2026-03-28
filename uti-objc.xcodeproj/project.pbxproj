@@ -19,7 +19,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		038EE3FF2F6B9635002237BD /* uti-objc */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "uti-objc"; sourceTree = BUILT_PRODUCTS_DIR; };
+		038CCFE02F7230C30061901C /* uti-objc.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "uti-objc.xcodeproj"; sourceTree = SOURCE_ROOT; };
+		038EE3FF2F6B9635002237BD /* uti */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = uti; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +45,7 @@
 		038EE3F62F6B9635002237BD = {
 			isa = PBXGroup;
 			children = (
+				038CCFE02F7230C30061901C /* uti-objc.xcodeproj */,
 				038EE4012F6B9635002237BD /* uti-objc */,
 				038EE4002F6B9635002237BD /* Products */,
 			);
@@ -52,7 +54,7 @@
 		038EE4002F6B9635002237BD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				038EE3FF2F6B9635002237BD /* uti-objc */,
+				038EE3FF2F6B9635002237BD /* uti */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -79,7 +81,7 @@
 			packageProductDependencies = (
 			);
 			productName = "uti-objc";
-			productReference = 038EE3FF2F6B9635002237BD /* uti-objc */;
+			productReference = 038EE3FF2F6B9635002237BD /* uti */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -245,7 +247,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = uti;
 			};
 			name = Debug;
 		};
@@ -253,7 +255,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = uti;
 			};
 			name = Release;
 		};
